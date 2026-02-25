@@ -1,3 +1,3 @@
 # PalindroneCheckerApp
-//created repository,added folder in documents,added module,added usecase.
-//UC1-WelcomePage
+//added usecase2,wrote code for checking a word whether it is a palindrome or not
+//UC2-HardcodePalindrome
